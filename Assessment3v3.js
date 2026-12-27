@@ -24,7 +24,11 @@ rl.question("How many Small Cars?",(smallcars)=>{
                   //calculate total cost
                   let vehicle = (smallcars * 45 + sedans * 60 + suvs * 85 + luxurycars * 120 + vans * 100) * days;
                   let add = gps * 10 + childseat * 8 + insurance * 15;
-                  let discount = vehicle >= 300 ? 30 : 0;
+                  if (vehicle >= 300) {
+                      discount = 30;
+                  } else {
+                      discount = 0;
+                  }
                   let finalAmount = vehicle - discount + add;
                   console.log("Total: $" + finalAmount);
                   //while loop for payment input
