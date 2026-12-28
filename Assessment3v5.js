@@ -107,6 +107,17 @@ rl.question("How many Small Cars? (0 or positive integer) ", (answer) => {//inpu
                                                 console.log("Payment received: $" + payment);
                                                 console.log("Change: $" + change);//display change
                                                 rl.close();//end the program
-                                            }})}
-                                    askPayment();//start the payment process
-                                    })})})})})})})});});
+                                            }
+                                        });
+                                    }
+                                    askPayment();
+                                });
+                            });
+                        });
+                    });
+                });
+            });
+        });
+    });
+});
+
